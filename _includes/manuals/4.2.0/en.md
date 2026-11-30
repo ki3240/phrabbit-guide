@@ -955,4 +955,4 @@ A. Open the original material and select **My Recordings**. The **Dictation** ta
 A. Study data is currently stored on the device by default. **Restore Purchase** with the same Apple ID restores Premium, but Wordbook entries, bookmarks, subtitles, and recordings do not automatically move to another device.
 
 
-Questions or problems? Email **phrabbit.support@gmail.com**. If the app showed you an error code, please include it — it tells us exactly where the problem happened.
+Questions or problems? Email **support@phrabbit.app**. If the app showed you an error code, please include it — it tells us exactly where the problem happened.

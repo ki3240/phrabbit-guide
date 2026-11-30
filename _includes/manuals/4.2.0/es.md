@@ -955,4 +955,4 @@ R. Abre el material original y elige **Mis grabaciones**. La pestaña **Dictado*
 R. Por ahora, los datos de estudio se guardan en el dispositivo. **Restaurar compra** con el mismo Apple ID recupera Premium, pero las entradas del vocabulario, los marcadores, los subtítulos y las grabaciones no pasan automáticamente a otro dispositivo.
 
 
-¿Tienes preguntas o problemas? Escribe a **phrabbit.support@gmail.com**. Si la app te mostró un código de error, inclúyelo: nos indica exactamente dónde ocurrió el problema.
+¿Tienes preguntas o problemas? Escribe a **support@phrabbit.app**. Si la app te mostró un código de error, inclúyelo: nos indica exactamente dónde ocurrió el problema.

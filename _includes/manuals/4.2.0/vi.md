@@ -955,4 +955,4 @@ Phrabbit Premium là **mua một lần**. Đây không phải gói đăng ký. S
 Đ. Hiện tại, dữ liệu học tập được lưu trên thiết bị. **Khôi phục giao dịch mua** với cùng Apple ID sẽ khôi phục Premium, nhưng các mục sổ từ vựng, dấu trang, phụ đề và bản thu không tự động chuyển sang thiết bị khác.
 
 
-Bạn có câu hỏi hoặc gặp sự cố? Hãy gửi email đến **phrabbit.support@gmail.com**. Nếu ứng dụng hiển thị mã lỗi, vui lòng gửi kèm mã đó — mã lỗi cho chúng tôi biết chính xác sự cố xảy ra ở đâu.
+Bạn có câu hỏi hoặc gặp sự cố? Hãy gửi email đến **support@phrabbit.app**. Nếu ứng dụng hiển thị mã lỗi, vui lòng gửi kèm mã đó — mã lỗi cho chúng tôi biết chính xác sự cố xảy ra ở đâu.
