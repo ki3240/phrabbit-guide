@@ -8,7 +8,13 @@
       <p class="lede hero-intro-short">{{ copy.mobile_intro }}</p>
     </div>
     <div class="hero-media">
-      {% include landing_screenshot.html id='hero' alt=copy.hero_alt priority=true mobile_detail=true %}
+      <div class="hero-demo">
+        <div class="hero-screen">
+          {% include landing_screenshot.html id='hero' alt=copy.hero_alt priority=true mobile_detail=true %}
+          <canvas class="hero-motion" aria-hidden="true" width="720" height="1561"
+                  data-plate="{{ '/assets/landing/hero-motion/' | append: lang | append: '.webp' | relative_url }}"></canvas>
+        </div>
+      </div>
     </div>
     <div class="hero-purchase">
       <div class="hero-actions">
@@ -23,6 +29,7 @@
     </div>
   </div>
 </section>
+<script defer src="{{ '/assets/js/hero-motion.js' | relative_url }}"></script>
 
 <div class="shell features">
   {% for feature in copy.features %}
@@ -41,7 +48,7 @@
   {% endfor %}
 </div>
 
-<section class="shell ipad-section">
+<section class="shell ipad-section" id="ipad-practice">
   <h2>{{ copy.ipad_title }}</h2>
   <div class="ipad-pair">
     <figure>
@@ -49,11 +56,15 @@
       <figcaption>{{ copy.ipad_player }}</figcaption>
     </figure>
     <figure>
-      {% include landing_screenshot.html id='dictation' alt='' %}
+      <div class="dictation-demo">
+        {% include landing_screenshot.html id='dictation' alt='' %}
+        {% include dictation_ink.html %}
+      </div>
       <figcaption>{{ copy.ipad_handwriting }}</figcaption>
     </figure>
   </div>
 </section>
+<script defer src="{{ '/assets/js/dictation-ink.js' | relative_url }}"></script>
 
 <section class="privacy-section">
   <div class="shell narrow">

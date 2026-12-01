@@ -126,7 +126,7 @@ h1 + p, h2 + p, p + p { margin-top: 1rem; }
 .hero-media { grid-column: 2; grid-row: 1 / 5; display: grid; place-items: center; }
 .screenshot { display: block; max-width: 13rem; min-width: 0; }
 .screenshot img { border-radius: clamp(.6rem, 2vw, 1.45rem); border: 1px solid #708398; }
-.screenshot--hero {
+.hero-demo {
   width: min(100%, 19rem);
   max-width: none;
   padding: .35rem;
@@ -135,6 +135,10 @@ h1 + p, h2 + p, p + p { margin-top: 1rem; }
   background: #061220;
   box-shadow: 0 1.5rem 4rem #06122080;
 }
+.hero-screen { position: relative; }
+.screenshot--hero { max-width: none; }
+.hero-motion { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { .hero-motion { display: none; } }
 .screenshot--hero img { border: 0; border-radius: 1.65rem; }
 
 .feature {
@@ -165,6 +169,29 @@ h1 + p, h2 + p, p + p { margin-top: 1rem; }
 .ipad-pair figure { margin: 0; }
 .ipad-pair .screenshot { max-width: none; }
 .ipad-pair figcaption { margin-top: .65rem; color: var(--muted); }
+
+.dictation-demo { position: relative; }
+.dictation-ink { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .dictation-ink.is-ready {
+    display: block;
+    position: absolute;
+    inset: 1px; /* Match the content inside the screenshot's border. */
+    width: calc(100% - 2px);
+    height: calc(100% - 2px);
+    pointer-events: none;
+  }
+  .dictation-ink path {
+    stroke-dasharray: 1;
+    animation: uncover-ink var(--duration) linear var(--start) both paused;
+  }
+  .dictation-ink.is-writing path { animation-play-state: running; }
+}
+@keyframes uncover-ink {
+  from { stroke-dashoffset: 1; opacity: 0; }
+  1% { opacity: 1; }
+  to { stroke-dashoffset: 0; opacity: 1; }
+}
 
 @media (max-width: 38rem) {
   .ipad-pair { grid-template-columns: 1fr; }
@@ -221,7 +248,7 @@ td { color: var(--muted); }
   .hero h1 { font-size: clamp(2rem, 9vw, 3rem); }
   .hero .platform, .hero-intro-full, .hero .highlights li:not(:last-child) { display: none; }
   .hero .hero-intro-short { display: block; margin-top: .65rem; margin-inline: auto; text-wrap: balance; }
-  .hero .screenshot--hero {
+  .hero .hero-demo {
     width: min(100%, 19rem);
     padding: 0;
     border-radius: 1.1rem;
@@ -235,7 +262,7 @@ td { color: var(--muted); }
 
 @media (max-width: 47rem) and (max-height: 44rem) {
   .hero-grid { row-gap: 1rem; }
-  .hero .screenshot--hero {
+  .hero .hero-demo {
     width: fit-content;
     max-width: min(100%, 19rem);
   }
